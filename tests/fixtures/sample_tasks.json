@@ -1,0 +1,31 @@
+{
+  "sample_tasks": [
+    {
+      "id": "task_001",
+      "title": "Research AI Dog Collar Market",
+      "description": "Research competitors for 'AI-powered dog collars' in Germany and Japan",
+      "markets": ["germany", "japan"],
+      "product": "AI-powered dog collars",
+      "research_type": "competitor_analysis",
+      "max_competitors": 10
+    },
+    {
+      "id": "task_002",
+      "title": "SaaS Project Management Tools",
+      "description": "Find top 5 SaaS competitors for 'project management tools' in France",
+      "markets": ["france"],
+      "product": "project management tools",
+      "research_type": "competitor_analysis",
+      "max_competitors": 5
+    },
+    {
+      "id": "task_003",
+      "title": "E-commerce Platform Research",
+      "description": "Research 'e-commerce platforms' pricing in Spain and Italy",
+      "markets": ["spain", "italy"],
+      "product": "e-commerce platforms",
+      "research_type": "pricing_analysis",
+      "max_competitors": 8
+    }
+  ]
+}

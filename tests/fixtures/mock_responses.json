@@ -1,0 +1,61 @@
+{
+  "vibe_api": {
+    "get_cards": {
+      "cards": [
+        {
+          "id": "card_123",
+          "title": "Research AI Dog Collars",
+          "description": "Research competitors for 'AI-powered dog collars' in Germany and Japan",
+          "column": "To Do",
+          "created_at": "2025-10-25T10:00:00Z"
+        }
+      ]
+    },
+    "create_card": {
+      "id": "card_456",
+      "title": "Find German Competitors",
+      "column": "In Progress",
+      "created_at": "2025-10-25T10:01:00Z"
+    }
+  },
+  "manus_api": {
+    "search_results": {
+      "results": [
+        {
+          "title": "TechHund GmbH - Smart Dog Collars",
+          "url": "https://techhund.de",
+          "snippet": "AI-powered GPS tracking collars for dogs with health monitoring"
+        },
+        {
+          "title": "KlugerHund - Intelligente Hundehalsbänder",
+          "url": "https://klugerhund.de",
+          "snippet": "Smarte Hundehalsbänder mit GPS und Aktivitätstracking"
+        }
+      ]
+    },
+    "scraped_content": {
+      "url": "https://techhund.de/preise",
+      "text": "Unsere Preise: Basic €29/Monat, Premium €79/Monat, Enterprise €199/Monat",
+      "language": "de"
+    }
+  },
+  "deepl_api": {
+    "translation": {
+      "source_lang": "DE",
+      "target_lang": "EN",
+      "text": "Our prices: Basic €29/month, Premium €79/month, Enterprise €199/month"
+    },
+    "write_improvement": {
+      "original": "German and Japanese competitors found. Prices range from €29 to €199. Features include GPS tracking, health monitoring.",
+      "improved": "Comprehensive market research reveals competitive pricing across German and Japanese markets, with solutions ranging from €29 to €199 monthly. Key features consistently include GPS tracking and advanced health monitoring capabilities."
+    }
+  },
+  "dedalus_api": {
+    "agent_status": {
+      "agent_id": "agent_worker_001",
+      "status": "running",
+      "current_task": "Find German Competitors",
+      "progress": 60
+    }
+  }
+}

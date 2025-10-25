@@ -1,0 +1,39 @@
+# Global Market Research AI - Python Dependencies
+# Hackathon Version (Simplified Stack)
+
+# Core Async Framework
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# API Clients
+requests==2.31.0
+httpx==0.25.2
+
+# Data Models & Validation
+pydantic==2.5.2
+python-dotenv==1.0.0
+
+# Natural Language Processing
+openai==1.6.1  # For task parsing and LLM features
+
+# Data Processing
+pyyaml==6.0.1
+python-dateutil==2.8.2
+
+# Logging & Monitoring
+loguru==0.7.2
+colorama==0.4.6  # Colored terminal output
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+
+# Development Tools
+black==23.12.1  # Code formatting
+flake8==6.1.0  # Linting
+mypy==1.7.1  # Type checking
+
+# Optional: If using specific API SDKs
+# deepl==1.16.1  # DeepL official SDK (if available)
+# Add Vibe, Dedalus, Manus SDKs if they exist
