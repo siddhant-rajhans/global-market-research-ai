@@ -1,6 +1,6 @@
 # Feature List - Global Market Research AI Team
 
-## 🎯 MVP Features (Hackathon Demo)
+## MVP Features (Hackathon Demo)
 
 ### 1. Natural Language Task Input
 **Description:** Users create a single Vibe Kanban card with a research request in plain English.
@@ -238,22 +238,7 @@ Results: Extract top 10-15 company URLs
 
 ---
 
-## 📊 Feature Priority Matrix
-
-| Feature | Priority | Complexity | Demo Impact |
-|---------|----------|------------|-------------|
-| Task Decomposition | HIGH | Medium | ⭐⭐⭐⭐⭐ |
-| Parallel Research | HIGH | High | ⭐⭐⭐⭐⭐ |
-| Web Scraping | HIGH | High | ⭐⭐⭐⭐⭐ |
-| Translation | HIGH | Low | ⭐⭐⭐⭐⭐ |
-| Report Generation | HIGH | Medium | ⭐⭐⭐⭐⭐ |
-| Vibe Integration | HIGH | Medium | ⭐⭐⭐⭐ |
-| Error Handling | MEDIUM | Medium | ⭐⭐⭐ |
-| Progress Tracking | MEDIUM | Low | ⭐⭐⭐⭐ |
-
----
-
-## 🎬 Demo Flow
+##  Demo Flow
 
 **Time: ~3-5 minutes**
 

@@ -2,16 +2,27 @@
 
 > **Hackathon Project**: An autonomous multi-agent system that conducts competitive market research across global markets using AI agents.
 
+## ⚡ Important: What This Project Is
+
+**This is NOT a Vibe Kanban extension or plugin.**
+
+This is a **separate, external AI agent system** that uses Vibe Kanban as a "message bus" / "project dashboard" via its API.
+
+- **Vibe Kanban** = Visual workflow & communication hub
+- **Manager Agent** = Orchestrator (hosted on Dedalus Labs)
+- **Worker Agents** = Executors (hosted on Dedalus Labs, using Manus.im)
+- **DeepL API** = Translation tool (used by agents)
+
 ## 🎯 The Pitch
 
 A "one-click" autonomous research team for startup founders who need to quickly size up competition in new markets.
 
 **Demo Flow:**
 1. User creates a Vibe Kanban card: *"Research competitors for 'AI-powered dog collars' in Germany and Japan"*
-2. Manager Agent breaks this into sub-tasks and creates cards
-3. Worker Agents run in parallel, searching localized Google, scraping websites
+2. Manager Agent (watching Vibe API) breaks this into sub-tasks and creates cards on Vibe
+3. Worker Agents (watching Vibe API) run in parallel, using Manus.im to scrape websites
 4. Agents use DeepL to translate foreign language content
-5. Manager synthesizes everything into a polished report using DeepL Write
+5. Manager synthesizes everything into a polished report using DeepL Write and posts to Vibe
 
 ## ✨ Key Features
 
